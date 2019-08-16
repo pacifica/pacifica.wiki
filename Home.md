@@ -4,4 +4,4 @@ Here we will get technical about how to use, develop, and release Pacifica softw
 
 ## Developers
 
-Developing core Pacifica features has requirements on developers in both development environment and workflow. Please checkout the [developers pages](develop) to learn more.
+Developing core Pacifica features has requirements on developers in both development environment and workflow. Please checkout the [developers pages](Pacifica-Developers) to learn more.
