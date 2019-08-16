@@ -1,0 +1,1 @@
+Please checkout the Pacifica [main site](https://pacifica.github.io) for more information and contact info outside of Github.
